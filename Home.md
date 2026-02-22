@@ -1,6 +1,6 @@
-### 📖 Menu Navigasi
+### 📖 Navigation Menu
 * [🏠 Home](Home)
-* [✨ Fitur Utama](Fitur-Utama)
-* [⚙️ Panduan Instalasi](Panduan-Instalasi)
-* [📊 Cara Penggunaan](Cara-Penggunaan)
-* [🤝 Panduan Kontribusi](Panduan-Kontribusi)
+* [✨ Key Features](Key-Features)
+* [⚙️ Installation Guide](Installation-Guide)
+* [📊 Usage Guide](Usage-Guide)
+* [🤝 Contribution Guide](Contribution-Guide)
